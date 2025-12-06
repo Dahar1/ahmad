@@ -1,23 +1,46 @@
-# Python
-*.pyc
-*.pyo
-*.pyd
+# Byte-compiled / optimized / DLL files
 __pycache__/
+*.py[cod]
+*$py.class
 
-# Django
+# Virtual environment
+venv/
+env/
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.sqlite3
 db.sqlite3
-/staticfiles/
+*.mo
+
+# Media files
 media/
 
-# Env
-.env
-*.env
+# Static files
+staticfiles/
 
-# VS Code
+# Environment variables
+.env
+
+# VSCode settings
 .vscode/
 
-# Mac
-.DS_Store
+# PyCharm
+.idea/
 
-# Others
-*.log
+# OS files
+.DS_Store
+Thumbs.db
+
+# Celery beat schedule file
+celerybeat-schedule
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Migrations (optional, can also push if you want)
+*/migrations/*.py
+!*/migrations/__init__.py
